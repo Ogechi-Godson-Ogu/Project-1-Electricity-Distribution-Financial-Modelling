@@ -238,7 +238,45 @@ The Project 1 workbook contains the analysis for:
 
 The workbook includes the network-level calculations, annual fixed-charge aggregation, customer growth analysis, revenue split analysis and supporting calculation checks.
 
-## 11. Conclusion
+## 11. Project Repository Structure
+
+The repository is organised into the main Excel financial modelling workbook and six supporting PDF reports covering revenue output and customer revenue growth across the three electricity distribution networks.
+
+```text
+Project-1-Electricity-Distribution-Financial-Modelling/
+│
+├── README.md
+│
+├── Financial_Modelling_Project.xlsx
+│
+└── Project Documentation/
+    │
+    ├── EPN_Financial_Modelling_Project 1_Customer_Revenue_Growth.pdf
+    ├── EPN_Financial_Modelling_Project 1_Revenue_Output.pdf
+    │
+    ├── LPN_Financial_Modelling_Customer_Revenu_Growth_Project 1.pdf
+    ├── LPN_Financial_Modelling_Revenue_Output_Project 1.pdf
+    │
+    ├── SEPN_Financial_Modelling_Project 1_Customer_Revenue_Growth.pdf
+    └── SEPN_Financial_Modelling_Project 1_Revenue_Output.pdf
+```
+
+### 12. Supporting Project Reports
+
+**Eastern Power Networks (EPN)**
+- [Customer Revenue Growth Report](Project%20Documentation/EPN_Financial_Modelling_Project%201_Customer_Revenue_Growth.pdf)
+- [Revenue Output Report](Project%20Documentation/EPN_Financial_Modelling_Project%201_Revenue_Output.pdf)
+
+**London Power Networks (LPN)**
+- [Customer Revenue Growth Report](Project%20Documentation/LPN_Financial_Modelling_Customer_Revenu_Growth_Project%201.pdf)
+- [Revenue Output Report](Project%20Documentation/LPN_Financial_Modelling_Revenue_Output_Project%201.pdf)
+
+**South Eastern Power Networks (SEPN)**
+- [Customer Revenue Growth Report](Project%20Documentation/SEPN_Financial_Modelling_Project%201_Customer_Revenue_Growth.pdf)
+- [Revenue Output Report](Project%20Documentation/SEPN_Financial_Modelling_Project%201_Revenue_Output.pdf)
+
+
+## 13. Conclusion
 
 This project provided practical experience in applying Microsoft Excel to a multi-year electricity distribution financial modelling task.
 
