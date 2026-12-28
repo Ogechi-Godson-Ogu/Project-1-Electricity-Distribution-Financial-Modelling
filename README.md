@@ -12,7 +12,16 @@ The analysis covers six financial years, from **2021 to 2026**, and uses Microso
 
 The project demonstrates the practical application of Excel formulas, lookup functions, conditional calculations, PivotTables, financial analysis and data validation in a structured financial modelling task.
 
-## 2. Project Objectives
+## 2. Financial Analysis Highlights
+
+- EPN recorded the highest annual aggregated fixed-charge values across all three network areas throughout 2021–2026.
+- LPN and SEPN recorded their highest annual totals in 2024.
+- In 2026, LPN Band 4 contributed approximately 78.40% of its annual fixed charges.
+- In 2026, EPN Band 3 contributed approximately 34.31%, becoming its largest charging-band contributor.
+- In 2026, SEPN Band 4 contributed approximately 65.18% of its annual fixed charges.
+- Customer-count analysis identified changes across charging bands, including reductions in selected customer groups.
+
+## 3. Project Objectives
 
 The main objectives were to:
 
@@ -26,7 +35,7 @@ The main objectives were to:
 8. Validate formula-based calculations against PivotTable summaries.
 9. Present the results in structured tables and charts to support financial analysis and reporting.
 
-## 3. Project Scope
+## 4. Project Scope
 
 The project focuses exclusively on three electricity distribution network areas.
 
@@ -47,7 +56,7 @@ The financial-year reporting period runs from **1 April to 31 March of the follo
 
 Each network area was analysed separately to preserve the distinction between its customer classifications, annual charges and financial results.
 
-## 4. Tools and Technologies
+## 5. Tools and Technologies
 
 - Microsoft Excel 2024
 - Excel formulas and functions
@@ -58,7 +67,7 @@ Each network area was analysed separately to preserve the distinction between it
 - Financial modelling and reporting
 - Charts and data visualisation
 
-## 5. Excel Skills and Functions Applied
+## 6. Excel Skills and Functions Applied
 
 The project involved the use of Excel functions and analytical techniques, including:
 
@@ -74,15 +83,15 @@ The project involved the use of Excel functions and analytical techniques, inclu
 - PivotTables for summarising and independently checking aggregated results.
 - Financial calculations and formula-based reconciliation.
 
-## 6. Methodology
+## 7. Methodology
 
 The analysis followed a structured financial modelling process.
 
-### 6.1 Data Preparation and Customer Classification
+### 7.1 Data Preparation and Customer Classification
 
 Customer information and Residual Charging Group classifications were organised in the relevant network worksheets. Lookup functions were used to retrieve the required information from the supporting source data.
 
-### 6.2 Annual Fixed-Charge Calculation
+### 7.2 Annual Fixed-Charge Calculation
 
 Annual import fixed charges were calculated for individual customers using the applicable daily import fixed-charge rates and the number of days in each financial year.
 
@@ -92,19 +101,19 @@ The calculation was:
 
 This converted the daily charge from pence into pounds and produced annual fixed-charge values.
 
-### 6.3 Aggregation by Charging Band
+### 7.3 Aggregation by Charging Band
 
 The annual fixed-charge values were aggregated into Bands 1–4 using `SUMIF` and `SUMIFS` functions.
 
 The aggregation provided annual totals for each charging band and made it possible to compare the financial contribution of different customer groups.
 
-### 6.4 PivotTable Validation
+### 7.4 PivotTable Validation
 
 PivotTables were created to independently summarise the annual fixed-charge values by charging band.
 
 The PivotTable results were compared with the formula-based aggregation results to check the consistency of the calculations.
 
-### 6.5 Year-on-Year Financial Analysis
+### 7.5 Year-on-Year Financial Analysis
 
 Year-on-year percentage changes were calculated to examine movements in aggregated annual fixed-charge values between financial years.
 
@@ -112,13 +121,13 @@ The percentage-change calculation was:
 
 **Percentage Change = (Current Year Value − Previous Year Value) ÷ Previous Year Value × 100**
 
-### 6.6 Customer Growth Analysis
+### 7.6 Customer Growth Analysis
 
 Customer numbers were calculated for each charging band and financial year using `COUNTIFS`.
 
 The resulting customer counts were compared across years to identify increases, decreases and changes in the distribution of customers across the four bands.
 
-### 6.7 Revenue Split Analysis
+### 7.7 Revenue Split Analysis
 
 The percentage contribution of each charging band to the total annual fixed charges was calculated.
 
@@ -128,7 +137,7 @@ The calculation was:
 
 This analysis helped identify the charging bands with the largest and smallest contributions to the annual fixed-charge totals.
 
-## 7. Key Analytical Outputs
+## 8. Key Analytical Outputs
 
 The model produced three principal customer and revenue analysis outputs, supported by annual fixed-charge aggregation and validation.
 
@@ -152,9 +161,9 @@ This output provides insight into the relative financial contribution of Bands 1
 
 **Additional financial analysis:** Annual fixed-charge values were aggregated by charging band, and year-on-year movements in those aggregated values were also examined. These calculations provided the financial basis for the revenue split analysis.
 
-## 8. Key Findings and Observations
+## 9. Key Findings and Observations
 
-### 8.1 Annual Aggregated Fixed Charges
+### 9.1 Annual Aggregated Fixed Charges
 
 The aggregated annual fixed-charge values showed differences in the financial contribution of the three network areas.
 
@@ -177,7 +186,7 @@ The results are summarised below.
 - All three network areas recorded lower aggregated values in 2023 than in 2022, followed by increases in 2024.
 - Between 2025 and 2026, LPN increased, EPN remained broadly stable, and SEPN declined.
 
-### 8.2 Revenue Distribution by Charging Band
+### 9.2 Revenue Distribution by Charging Band
 
 The revenue split analysis showed that the contribution of each charging band varied across the network areas.
 
@@ -187,7 +196,7 @@ The revenue split analysis showed that the contribution of each charging band va
 
 These differences demonstrate why the three network areas were analysed separately rather than combined into one financial summary.
 
-### 8.3 Customer Growth Analysis
+### 9.3 Customer Growth Analysis
 
 The customer growth analysis examined changes in customer numbers across Bands 1–4.
 
@@ -199,19 +208,19 @@ Some of the observed patterns included:
 
 The analysis provides a clearer understanding of changes in customer distribution across the charging bands.
 
-### 8.4 Analytical Significance
+### 9.4 Analytical Significance
 
 The results demonstrate that differences in customer distribution and charging-band contributions can influence the financial profile of each network area.
 
 The combined analysis of customer values, customer percentage changes and revenue split provides a structured basis for understanding customer movements and the distribution of annual fixed charges.
 
-### 8.5 Calculation Checks and Reconciliation
+### 9.5 Calculation Checks and Reconciliation
 
 Formula-based annual fixed-charge aggregations were compared with PivotTable summaries.
 
 This provided an additional validation step to assess whether the aggregated values produced by the formulas were consistent with the independently summarised results.
 
-## 9. Skills Demonstrated
+## 10. Skills Demonstrated
 
 This project demonstrates practical experience in:
 
@@ -228,7 +237,7 @@ This project demonstrates practical experience in:
 - Financial reporting and data visualisation.
 - Analytical interpretation and presentation of findings.
 
-## 10. Project Deliverables
+## 11. Project Deliverables
 
 The Project 1 workbook contains the analysis for:
 
@@ -238,7 +247,7 @@ The Project 1 workbook contains the analysis for:
 
 The workbook includes the network-level calculations, annual fixed-charge aggregation, customer growth analysis, revenue split analysis and supporting calculation checks.
 
-## 11. Project Repository Structure
+## 12. Project Repository Structure
 
 The repository is organised into the main Excel financial modelling workbook and six supporting PDF reports covering revenue output and customer revenue growth across the three electricity distribution networks.
 
@@ -261,7 +270,7 @@ Project-1-Electricity-Distribution-Financial-Modelling/
     └── SEPN_Financial_Modelling_Project 1_Revenue_Output.pdf
 ```
 
-### 12. Supporting Project Reports
+### 13. Supporting Project Reports
 
 **Eastern Power Networks (EPN)**
 - [Customer Revenue Growth Report](Project%20Documentation/EPN_Financial_Modelling_Project%201_Customer_Revenue_Growth.pdf)
@@ -275,8 +284,13 @@ Project-1-Electricity-Distribution-Financial-Modelling/
 - [Customer Revenue Growth Report](Project%20Documentation/SEPN_Financial_Modelling_Project%201_Customer_Revenue_Growth.pdf)
 - [Revenue Output Report](Project%20Documentation/SEPN_Financial_Modelling_Project%201_Revenue_Output.pdf)
 
+## 14. Data and Methodology Note
 
-## 13. Conclusion
+The financial figures presented in this project represent calculated annual import fixed charges based on the applicable daily charging rates and customer classifications. They should not be interpreted as total electricity sales revenue or overall network revenue.
+
+The analysis covers LPN, EPN and SEPN separately for the 2021–2026 financial years. Calculations were performed using Microsoft Excel formulas and checked against PivotTable summaries. Reported percentages represent each charging band's contribution to the relevant network's annual aggregated fixed charges.
+
+## 15. Conclusion
 
 This project provided practical experience in applying Microsoft Excel to a multi-year electricity distribution financial modelling task.
 
